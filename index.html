@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Manish Portfolio</title>
+  <link rel="shortcut icon" href="favicon.png" type="image/png"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="#home" class="logo">Manish</a>
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="container">
+    <h1>Manish Mhatre</h1>
+    <p>Aspiring Android Developer | Java | Mobile App Development</p>
+    <p class="micro">Passionate about building user-friendly mobile applications and solving real-world problems.</p>
+    <div class="cta-group">
+      <a href="#contact" class="btn primary">Get In Touch</a>
+      <a href="#projects" class="btn">See Work</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <div class="container">
+    <h2>About Me</h2>
+    <p>
+      I am an aspiring Mobile App Developer with a strong foundation in Android development.
+      I have experience working with Java and cross-platform technologies like Flutter.
+    </p>
+    <p>
+      I am passionate about designing, developing, and deploying user-friendly applications.
+      I enjoy learning new technologies and building scalable and maintainable solutions.
+    </p>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section">
+  <div class="container">
+    <h2>Experience</h2>
+
+    <article class="card">
+      <h3>App Development Intern – CodeAlpha</h3>
+      <p><em>July 2024 - August 2024</em></p>
+      <ul>
+        <li>Developed 3 Android applications from scratch using Java and XML.</li>
+        <li>Built an interactive quiz app with question-answer logic and score tracking.</li>
+        <li>Created a motivational quotes app with sharing functionality.</li>
+        <li>Developed a workout tracking application with UI design and progress recording.</li>
+      </ul>
+    </article>
+
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <div class="container">
+    <h2>Projects</h2>
+
+    <article class="card">
+      <h3>Quote Application</h3>
+      <p>
+        A dynamic application that allows users to browse, categorize, and share quotes.
+        Includes features like favorites and social media sharing.
+      </p>
+      <p><strong>Tech:</strong> Java, XML, Android Studio</p>
+    </article>
+
+    <article class="card">
+      <h3>Smart Farming Application</h3>
+      <p>
+        An app that provides weather forecasts, crop management tools, and pest detection
+        to help farmers make data-driven decisions.
+      </p>
+      <p><strong>Tech:</strong> Java, Android Studio</p>
+    </article>
+
+    <article class="card">
+      <h3>Fitness Workout Application</h3>
+      <p>
+        A fitness app that provides workout routines, diet plans, and progress tracking.
+        Includes features to add workouts and monitor user performance.
+      </p>
+      <p><strong>Tech:</strong> Java, XML, SQLite</p>
+    </article>
+
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+  <div class="container">
+    <h2>Skills</h2>
+    <div class="skill-grid">
+      <span>Java</span>
+      <span>Python</span>
+      <span>C++</span>
+      <span>Android Development</span>
+      <span>Flutter (Basics)</span>
+      <span>MySQL</span>
+      <span>Git & GitHub</span>
+      <span>Android Studio</span>
+      <span>IntelliJ IDEA</span>
+      <span>VS Code</span>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section contact-section">
+  <div class="container">
+    <h2>Contact</h2>
+    <p>Reach out via email or LinkedIn:</p>
+    <ul>
+      <li>Email: <a href="mailto:mhatre.manish2040@gmail.com">mhatre.manish2040@gmail.com</a></li>
+      <li>LinkedIn: <a href="https://www.linkedin.com/in/manish-mhatre-242a5a311" target="_blank">linkedin.com/in/manish-mhatre</a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© <span id="year"></span> Manish Mhatre</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
